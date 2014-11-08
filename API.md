@@ -11,14 +11,17 @@ The general pattern of API URLs is
 * pollsters
 * questions
 * topics
-##### Choices
+
+**Choices**
 Examples: 
-`http://predvolebnipruzkumy.cz/api/v0.1/choices/` returns all the available results
-`http://predvolebnipruzkumy.cz/api/v0.1/choices/?abbreviation=Piráti` returns filtered results
-###### Filterable fields
+`http://predvolebnipruzkumy.cz/api/v0.1/choices/` 
+returns all the available results
+`http://predvolebnipruzkumy.cz/api/v0.1/choices/?abbreviation=Piráti` 
+returns filtered results
+Filterable fields
 _id_
 _abbreviation_
-##### Data
+**Data**
 Examples:
 `http://predvolebnipruzkumy.cz/api/v0.1/data/` returns all the available data (warning: big file)
 `http://predvolebnipruzkumy.cz/api/v0.1/data/?topic_id=model-psp&pollster_id=cvvm&since=2014-01-01` returns all data from pollster CVVM on models of PSP since 2014-01-01
