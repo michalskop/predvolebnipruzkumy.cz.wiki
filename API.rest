@@ -9,9 +9,9 @@ The API is read-only. It accepts GET and POST requests. API returns JSON file.
 The general pattern of API URLs is
 ::
     http://predvolebnipruzkumy.cz/api/v0.1/<data-collection>/?<parameters>`
-::
+
 Available data collections
-==========================
+--------------------------
 - choices
 - data
 - polls
