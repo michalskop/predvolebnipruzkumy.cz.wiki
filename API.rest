@@ -23,28 +23,97 @@ Choices
 -------
 Examples: 
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/choices/` 
-returns all the available results
+    http://predvolebnipruzkumy.cz/api/v0.1/choices/
+returns all the available results.
 ::
     http://predvolebnipruzkumy.cz/api/v0.1/choices/?abbreviation=Piráti
-returns filtered results
+returns filtered results.
 
 Filterable fields
-_id_
-_abbreviation_
-**Data**
+~~~~~~~~~~~~~~~~~~
+- id
+- abbreviation
+
+Data
+-----
 Examples:
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/data/` returns all the available data (warning: big file)
+    http://predvolebnipruzkumy.cz/api/v0.1/data/
+returns all the available data (warning: big file).
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/data/?topic_id=model-psp&pollster_id=cvvm&since=2014-01-01` returns all data from pollster CVVM on models of PSP since 2014-01-01
+    http://predvolebnipruzkumy.cz/api/v0.1/data/?topic_id=model-psp&pollster_id=cvvm&since=2014-01-01
+returns all data from pollster CVVM on models of PSP since 2014-01-01.
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/data/?topic_id=model-psp&choice_id=pirati&since=2014-01-01&until=2014-07-01` returns all data from all pollsters on party Piráti from models of PSP since 2014-01-01 until 2014-07-01
-###### Filterable fields
-_question_identifier_
-_poll_identifier_
-_pollster_id_
-_topic_id_
-_choice_id_
-_since_
-_until_
+    http://predvolebnipruzkumy.cz/api/v0.1/data/?topic_id=model-psp&choice_id=pirati&since=2014-01-01&until=2014-07-01
+returns all data from all pollsters on party Piráti from models of PSP since 2014-01-01 until 2014-07-01.
+
+Filterable fields
+~~~~~~~~~~~~~~~~~~
+- question_identifier
+- poll_identifier
+- pollster_id
+- topic_id
+- choice_id
+- since
+- until
+
+Polls
+-----
+Examples:
+::
+    http://predvolebnipruzkumy.cz/api/v0.1/polls/
+returns all the available polls.
+::
+    http://predvolebnipruzkumy.cz/api/v0.1/polls/?pollster_id=cvvm
+returns all the polls done by CVVM
+
+Filterable fields
+~~~~~~~~~~~~~~~~~~
+- pollster_id
+- identifier
+
+Pollsters
+---------
+Examples:
+::
+    http://predvolebnipruzkumy.cz/api/v0.1/pollsters/
+returns all the available pollsters.
+::
+    http://predvolebnipruzkumy.cz/api/v0.1/pollsters/?id=cvvm
+returns the info on CVVM
+
+Filterable fields
+~~~~~~~~~~~~~~~~~~
+- id
+
+Questions
+---------
+Examples:
+::
+    http://predvolebnipruzkumy.cz/api/v0.1/questions/
+returns all the available questions.
+::
+    http://predvolebnipruzkumy.cz/api/v0.1/questions/?poll_identifier=2014-01&pollster_id=cvvm&topic_id=ucast-psp
+returns the info on question of pollster CVVM, with poll identifier 2014-01 and topic Účast PSP
+
+Filterable fields
+~~~~~~~~~~~~~~~~~~
+- identifier
+- poll_identifier
+- pollster_id
+- topic_id
+- open
+
+Topics
+---------
+Examples:
+::
+    http://predvolebnipruzkumy.cz/api/v0.1/topics/
+returns all the available topics.
+::
+    http://predvolebnipruzkumy.cz/api/v0.1/topics/?id=model-psp
+returns the info on Model PSP topic
+
+Filterable fields
+~~~~~~~~~~~~~~~~~~
+- id
