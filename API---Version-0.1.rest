@@ -22,10 +22,10 @@ Choices
 -------
 Examples: 
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/choices/
+    http://volebnipruzkumy.cz/api/v0.1/choices/
 returns all the available results.
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/choices/?abbreviation=Piráti
+    http://volebnipruzkumy.cz/api/v0.1/choices/?abbreviation=Piráti
 returns filtered results.
 
 Filterable fields
@@ -37,13 +37,13 @@ Data
 -----
 Examples:
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/data/
+    http://volebnipruzkumy.cz/api/v0.1/data/
 returns all the available data (warning: big file).
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/data/?topic_id=model-psp&pollster_id=cvvm&since=2014-01-01
+    http://volebnipruzkumy.cz/api/v0.1/data/?topic_id=model-psp&pollster_id=cvvm&since=2014-01-01
 returns all data from pollster CVVM on models of PSP since 2014-01-01.
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/data/?topic_id=model-psp&choice_id=pirati&since=2014-01-01&until=2014-07-01
+    http://volebnipruzkumy.cz/api/v0.1/data/?topic_id=model-psp&choice_id=pirati&since=2014-01-01&until=2014-07-01
 returns all data from all pollsters on party Piráti from models of PSP since 2014-01-01 until 2014-07-01.
 
 Filterable fields
@@ -60,10 +60,10 @@ Polls
 -----
 Examples:
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/polls/
+    http://volebnipruzkumy.cz/api/v0.1/polls/
 returns all the available polls.
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/polls/?pollster_id=cvvm
+    http://volebnipruzkumy.cz/api/v0.1/polls/?pollster_id=cvvm
 returns all the polls done by CVVM
 
 Filterable fields
@@ -75,10 +75,10 @@ Pollsters
 ---------
 Examples:
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/pollsters/
+    http://volebnipruzkumy.cz/api/v0.1/pollsters/
 returns all the available pollsters.
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/pollsters/?id=cvvm
+    http://volebnipruzkumy.cz/api/v0.1/pollsters/?id=cvvm
 returns the info on CVVM
 
 Filterable fields
@@ -89,10 +89,10 @@ Questions
 ---------
 Examples:
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/questions/
+    http://volebnipruzkumy.cz/api/v0.1/questions/
 returns all the available questions.
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/questions/?poll_identifier=2014-01&pollster_id=cvvm&topic_id=ucast-psp
+    http://volebnipruzkumy.cz/api/v0.1/questions/?poll_identifier=2014-01&pollster_id=cvvm&topic_id=ucast-psp
 returns the info on question of pollster CVVM, with poll identifier 2014-01 and topic Účast PSP
 
 Filterable fields
@@ -107,10 +107,10 @@ Topics
 ---------
 Examples:
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/topics/
+    http://volebnipruzkumy.cz/api/v0.1/topics/
 returns all the available topics.
 ::
-    http://predvolebnipruzkumy.cz/api/v0.1/topics/?id=model-psp
+    http://volebnipruzkumy.cz/api/v0.1/topics/?id=model-psp
 returns the info on Model PSP topic
 
 Filterable fields
